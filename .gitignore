@@ -1,0 +1,19 @@
+# Configuración local y credenciales
+local.properties
+*.jks
+*.keystore
+.env
+.env.*
+
+# Android Studio y Gradle
+.gradle/
+.idea/
+*.iml
+**/build/
+.cxx/
+.externalNativeBuild/
+.kotlin/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
